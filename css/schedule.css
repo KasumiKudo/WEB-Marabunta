@@ -1,0 +1,103 @@
+.schedule-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    background: #13161e;
+    border: 1px solid #2a2f3a;
+    padding: 12px 24px;
+    border-radius: 40px;
+    color: #eef2ff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.tab-btn:hover {
+    border-color: #f5b042;
+    color: #f5b042;
+}
+
+.tab-btn.active {
+    background: #f5b042;
+    color: #0a0c10;
+    border-color: #f5b042;
+}
+
+.schedule-content {
+    background: #13161e;
+    border-radius: 28px;
+    overflow-x: auto;
+    margin: 20px 0 40px;
+    border: 1px solid #2a2f3a;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #252b36;
+}
+
+.schedule-table th {
+    background: #1b1f2a;
+    color: #f5b042;
+    font-weight: 700;
+}
+
+/* Убрана подсветка строки при наведении */
+.schedule-table tr:hover {
+    background: transparent;
+}
+
+.trainer-badge {
+    background: #f5b04220;
+    color: #f5b042;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.personal-card {
+    background: linear-gradient(135deg, #1b1f2a, #13161e);
+    border-radius: 28px;
+    padding: 40px;
+    text-align: center;
+    margin: 40px 0;
+    border: 1px solid #f5b04230;
+}
+
+.personal-card i {
+    font-size: 3rem;
+    color: #f5b042;
+    margin-bottom: 20px;
+}
+
+.personal-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.personal-card p {
+    color: #b3bfda;
+    margin-bottom: 25px;
+}
+
+.loading, .schedule-loading {
+    text-align: center;
+    padding: 40px;
+    color: #8e99ae;
+}

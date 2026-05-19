@@ -1,0 +1,114 @@
+// ============================================
+// ПЕРЕМЕННЫЕ
+// ============================================
+$bg-card: #13161e;
+$border-light: #2a2f3a;
+$primary: #f5b042;
+$bg-dark: #0a0c10;
+$text-muted: #b3bfda;
+
+// ============================================
+// СТИЛИ ДЛЯ СТРАНИЦЫ ТРЕНЕРОВ
+// ============================================
+
+.trainers-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.trainers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin: 40px auto;
+    justify-items: center;
+    align-items: center;
+    max-width: 1100px;
+    width: 100%;
+
+    @media (max-width: 900px) {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 700px;
+        gap: 30px;
+    }
+
+    @media (max-width: 600px) {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+        gap: 25px;
+    }
+}
+
+.trainer-card {
+    background: $bg-card;
+    border-radius: 28px;
+    overflow: hidden;
+    border: 1px solid $border-light;
+    text-align: center;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    transition: none;
+    display: flex;
+    flex-direction: column;
+
+    &:hover {
+        transform: none;
+        border-color: $border-light;
+        box-shadow: none;
+    }
+
+    img {
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        object-position: center;
+        display: block;
+        margin: 25px auto 0 auto;
+        border-radius: 50%;
+        border: 3px solid $primary;
+        background-color: $bg-dark;
+
+        @media (max-width: 600px) {
+            width: 160px;
+            height: 160px;
+            margin-top: 20px;
+        }
+    }
+
+    h3 {
+        font-size: 1.4rem;
+        margin: 18px 0 8px;
+
+        @media (max-width: 600px) {
+            font-size: 1.3rem;
+            margin: 15px 0 6px;
+        }
+    }
+
+    .specialty {
+        color: $primary;
+        font-weight: 600;
+        margin-bottom: 12px;
+        font-size: 0.95rem;
+
+        @media (max-width: 600px) {
+            font-size: 0.85rem;
+        }
+    }
+
+    .description {
+        padding: 0 20px 25px;
+        color: $text-muted;
+        flex-grow: 1;
+        font-size: 0.9rem;
+        line-height: 1.4;
+
+        @media (max-width: 600px) {
+            padding: 0 15px 20px;
+            font-size: 0.85rem;
+        }
+    }
+}

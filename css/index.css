@@ -1,0 +1,12 @@
+.hero .btn {
+    margin-top: 30px;
+}
+
+
+.card i {
+    transition: none;
+}
+
+.card:hover i {
+    transform: none;
+}
