@@ -17,8 +17,8 @@ document.addEventListener('DOMContentLoaded', function() { // Ждёт, пока
       
     animatedElements.forEach(el => {
         el.style.opacity = '0'; // прозрачный
-        el.style.transform = 'translateY(20px)';  // Начальное состояние: смещён вниз на 20px
-        el.style.transition = 'opacity 0.5s ease, transform 0.4s ease'; // Плавные переходы для анимации
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.5s ease, transform 0.4s ease';
         observer.observe(el);// Начинаем следить за этим элементом
     });
 });

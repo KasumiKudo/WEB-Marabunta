@@ -1,15 +1,11 @@
-// ============================================
-// ПЕРЕМЕННЫЕ
-// ============================================
+
 $bg-card: #13161e;
 $border-light: #2a2f3a;
 $primary: #f5b042;
 $bg-dark: #0a0c10;
 $text-muted: #b3bfda;
 
-// ============================================
-// СТИЛИ ДЛЯ СТРАНИЦЫ ТРЕНЕРОВ
-// ============================================
+
 
 .trainers-wrapper {
     display: flex;
@@ -54,22 +50,16 @@ $text-muted: #b3bfda;
     display: flex;
     flex-direction: column;
 
-    &:hover {
-        transform: none;
-        border-color: $border-light;
-        box-shadow: none;
-    }
-
     img {
         width: 180px;
         height: 180px;
-        object-fit: cover;
+        object-fit: cover;//картинка заполняет квадрат, обрезая лишнее
         object-position: center;
         display: block;
         margin: 25px auto 0 auto;
         border-radius: 50%;
         border: 3px solid $primary;
-        background-color: $bg-dark;
+        
 
         @media (max-width: 600px) {
             width: 160px;
